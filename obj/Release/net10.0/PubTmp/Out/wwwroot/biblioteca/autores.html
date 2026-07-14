@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Autores</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+        <h1>Biblioteca</h1>
+        <h2>Pantalla Simple 1 - Autores</h2>
+
+        <input type="hidden" id="txtIdAutor">
+
+        <label>Nombre</label>
+        <input type="text" id="txtNombre">
+
+        <label>Apellido</label>
+        <input type="text" id="txtApellido">
+
+        <div class="botones">
+            <button onclick="guardarAutor()">Guardar</button>
+            <button onclick="modificarAutor()">Modificar</button>
+            <button onclick="eliminarAutor()">Eliminar</button>
+            <button onclick="buscarAutor()">Buscar</button>
+            <button onclick="limpiarAutor()">Limpiar</button>
+        </div>
+
+        <h2>Listado de Autores</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Seleccionar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaAutores"></tbody>
+        </table>
+
+        <button class="btn-salir" onclick="location.href='index.html'">Volver a Biblioteca</button>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/autores.js"></script>
+</body>
+</html>

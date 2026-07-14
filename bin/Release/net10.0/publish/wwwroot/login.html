@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Apps Distribuidas G13</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>ERP Distribuido G13</h1>
+        <h3>Inicio de Sesión</h3>
+
+        <label>Correo</label>
+        <input type="email" id="txtCorreo" placeholder="admin@erp.com">
+
+        <label>Contraseña</label>
+        <input type="password" id="txtPassword" placeholder="Ingrese su contraseña">
+
+        <button id="btnLogin">Iniciar Sesión</button>
+
+        <p id="mensaje"></p>
+
+        <div class="separador">
+            <span>o</span>
+        </div>
+
+        <div id="g_id_onload"
+             data-client_id="351454709202-0udsqh6apqcp8e5hh5n3ch768cj4jqig.apps.googleusercontent.com"
+             data-callback="handleCredentialResponse">
+        </div>
+
+        <div class="g_id_signin"
+             data-type="standard"
+             data-size="large"
+             data-theme="outline"
+             data-text="signin_with"
+             data-shape="rectangular"
+             data-logo_alignment="left">
+        </div>
+
+    </div>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

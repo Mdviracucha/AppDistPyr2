@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Movimientos Bancarios</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+        <h1>Bancos</h1>
+        <h2>Pantalla Compleja - Movimientos Bancarios</h2>
+
+        <div class="panel-cola">
+            <div>
+                <strong>Cola RabbitMQ:</strong>
+                <span>pagos_bancos</span>
+            </div>
+
+            <div>
+                <strong>Transacciones pendientes:</strong>
+                <span id="lblPendientesCola">0</span>
+            </div>
+
+            <button onclick="importarTransacciones()">
+                Importar transacciones
+            </button>
+
+            <button onclick="consultarPendientesCola()">
+                Actualizar cola
+            </button>
+        </div>
+
+        <div class="grupo-doble">
+            <div>
+                <label>Banco</label>
+                <select id="cmbBanco"></select>
+            </div>
+
+            <div>
+                <label>Tipo Movimiento</label>
+                <select id="cmbTipoMovimiento"></select>
+            </div>
+        </div>
+
+        <div class="grupo-doble">
+            <div>
+                <label>Origen</label>
+                <select id="cmbOrigen">
+                    <option value="">-- Seleccione origen --</option>
+                    <option value="FACTURACION">FACTURACION</option>
+                    <option value="BIBLIOTECA">BIBLIOTECA</option>
+                    <option value="BANCO">BANCO</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Número Documento</label>
+                <input type="text" id="txtNumeroDocumento" placeholder="Ej: FAC-000001">
+            </div>
+        </div>
+
+        <label>Valor</label>
+        <input type="number" id="txtValor" step="0.01" min="0">
+
+        <div class="botones">
+            <button onclick="registrarMovimiento()">Registrar Movimiento</button>
+            <button onclick="listarMovimientos()">Actualizar Lista</button>
+            <button onclick="limpiarMovimiento()">Limpiar</button>
+            <button onclick="location.href='index.html'">Volver</button>
+        </div>
+
+        <h2>Historial de Movimientos</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Banco</th>
+                    <th>Tipo Movimiento</th>
+                    <th>Origen</th>
+                    <th>Documento</th>
+                    <th>Valor</th>
+                    <th>Fecha</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="tablaMovimientos"></tbody>
+        </table>
+
+        <h2>Saldos Bancarios</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID Banco</th>
+                    <th>Banco</th>
+                    <th>Cuenta</th>
+                    <th>Tipo Cuenta</th>
+                    <th>Saldo</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="tablaSaldos"></tbody>
+        </table>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/movimientos.js"></script>
+</body>
+</html>

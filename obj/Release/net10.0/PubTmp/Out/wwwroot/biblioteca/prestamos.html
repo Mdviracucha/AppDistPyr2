@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Préstamos Biblioteca</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+        <h1>Biblioteca</h1>
+        <h2>Pantalla Compleja - Préstamos</h2>
+
+        <label>Descripción</label>
+        <input type="text" id="txtDescripcion" placeholder="Ej: Préstamo de libros por transferencia">
+
+        <label>Banco Destino</label>
+        <select id="cmbBanco"></select>
+
+        <hr>
+
+        <h2>Detalle de Libros</h2>
+
+        <div class="grupo-doble">
+            <div>
+                <label>Libro</label>
+                <select id="cmbLibro" onchange="mostrarDatosLibro()"></select>
+            </div>
+
+            <div>
+                <label>Cantidad</label>
+                <input type="number" id="txtCantidad" min="1" value="1">
+            </div>
+        </div>
+
+        <div class="grupo-triple">
+            <div>
+                <label>Valor Préstamo</label>
+                <input type="text" id="txtValorPrestamo" readonly>
+            </div>
+
+            <div>
+                <label>Stock Disponible</label>
+                <input type="text" id="txtStock" readonly>
+            </div>
+
+            <div>
+                <label>Fecha Entrega</label>
+                <input type="date" id="txtFechaEntrega">
+            </div>
+        </div>
+
+        <label>Subtotal Línea</label>
+        <input type="text" id="txtSubtotalLinea" readonly>
+
+        <div class="botones">
+            <button onclick="agregarDetalle()">Agregar Libro</button>
+            <button onclick="guardarPrestamo()">Guardar Préstamo</button>
+            <button onclick="limpiarPrestamo()">Limpiar</button>
+            <button onclick="listarPrestamos()">Actualizar Lista</button>
+        </div>
+
+        <h2>Detalle Agregado</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Libro</th>
+                    <th>Cantidad</th>
+                    <th>Fecha Entrega</th>
+                    <th>Valor Unitario</th>
+                    <th>Subtotal</th>
+                    <th>Quitar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaDetalle"></tbody>
+        </table>
+
+        <div class="totales">
+            <p><strong>Subtotal:</strong> $<span id="lblSubtotal">0.00</span></p>
+            <p><strong>IVA 15%:</strong> $<span id="lblIva">0.00</span></p>
+            <p><strong>Total:</strong> $<span id="lblTotal">0.00</span></p>
+        </div>
+
+        <h2>Préstamos Registrados</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Número</th>
+                    <th>Fecha</th>
+                    <th>Descripción</th>
+                    <th>Banco</th>
+                    <th>Total</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="tablaPrestamos"></tbody>
+        </table>
+
+        <button class="btn-salir" onclick="location.href='index.html'">
+            Volver a Biblioteca
+        </button>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/prestamos.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Menú Principal - ERP G13</title>
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+    <main class="panel-principal">
+
+        <h1>MINI ERP DISTRIBUIDO G13</h1>
+        <p class="subtitulo">Seleccione el módulo al que desea ingresar</p>
+
+        <section class="modulos">
+            <button class="card-modulo" onclick="irFacturacion()">
+                <span>📄</span>
+                <h2>Facturación</h2>
+                <p>Clientes, productos, facturas y reportes</p>
+            </button>
+
+            <button class="card-modulo" onclick="irBancos()">
+                <span>🏦</span>
+                <h2>Bancos</h2>
+                <p>Bancos, movimientos y saldos</p>
+            </button>
+
+            <button class="card-modulo" onclick="irBiblioteca()">
+                <span>📚</span>
+                <h2>Biblioteca</h2>
+                <p>Autores, libros, préstamos y reportes</p>
+            </button>
+        </section>
+
+        <section id="areaAdmin" class="admin-area">
+            <h3>Administración del Sistema</h3>
+
+            <button class="card-admin" onclick="irUsuarios()">
+                <span>👤</span>
+                <h2>Gestión de Usuarios</h2>
+                <p>Crear, modificar, eliminar y consultar usuarios</p>
+            </button>
+        </section>
+
+        <button class="btn-salir" onclick="cerrarSesion()">Cerrar Sesión</button>
+
+    </main>
+
+    <script src="js/header.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>

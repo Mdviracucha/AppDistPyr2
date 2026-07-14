@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Módulo Bancos</title>
+    <link rel="stylesheet" href="../css/menu.css">
+</head>
+<body>
+
+    <main class="panel-principal">
+        <h1>MÓDULO BANCOS</h1>
+        <p class="subtitulo">Seleccione la pantalla que desea abrir</p>
+
+        <section class="modulos">
+            <button class="card-modulo" onclick="location.href='bancos.html'">
+                <span>🏦</span>
+                <h2>Simple 1</h2>
+                <p>Bancos</p>
+            </button>
+
+            <button class="card-modulo" onclick="location.href='tiposMovimiento.html'">
+                <span>🔁</span>
+                <h2>Simple 2</h2>
+                <p>Tipos Movimiento</p>
+            </button>
+
+            <button class="card-modulo" onclick="location.href='movimientos.html'">
+                <span>💵</span>
+                <h2>Compleja</h2>
+                <p>Movimientos Bancarios</p>
+            </button>
+        </section>
+
+        <section class="modulos" style="margin-top:30px;">
+            <button class="card-modulo" onclick="location.href='reporteMovimientos.html'">
+                <span>📊</span>
+                <h2>Reporte 1</h2>
+                <p>Movimientos por Banco</p>
+            </button>
+
+            <button class="card-modulo" onclick="location.href='reporteSaldos.html'">
+                <span>📈</span>
+                <h2>Reporte 2</h2>
+                <p>Saldos Bancarios</p>
+            </button>
+        </section>
+
+        <button class="btn-salir" onclick="location.href='../menu.html'">Volver al Menú</button>
+    </main>
+
+    <script src="../js/header.js"></script>
+
+</body>
+</html>

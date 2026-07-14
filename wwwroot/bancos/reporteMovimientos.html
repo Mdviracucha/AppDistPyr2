@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Reporte Movimientos por Banco</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+        <h1>Bancos</h1>
+        <h2>Reporte 1 - Movimientos por Banco</h2>
+
+        <label>Banco</label>
+        <select id="cmbBanco"></select>
+
+        <div class="grupo-doble">
+            <div>
+                <label>Desde</label>
+                <input type="date" id="txtDesde">
+            </div>
+
+            <div>
+                <label>Hasta</label>
+                <input type="date" id="txtHasta">
+            </div>
+        </div>
+
+        <div class="botones">
+            <button onclick="consultarReporte()">Consultar</button>
+            <button onclick="imprimirReporte()">Imprimir</button>
+            <button onclick="limpiarTabla()">Limpiar</button>
+            <button onclick="location.href='index.html'">Volver</button>
+        </div>
+
+        <h2>Resultado</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Banco</th>
+                    <th>Origen</th>
+                    <th>Documento</th>
+                    <th>Valor</th>
+                    <th>Fecha</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="tablaReporte"></tbody>
+        </table>
+
+        <div class="totales">
+            <p><strong>Total movimientos:</strong> $<span id="lblTotal">0.00</span></p>
+        </div>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/reporteMovimientosBanco.js"></script>
+</body>
+</html>

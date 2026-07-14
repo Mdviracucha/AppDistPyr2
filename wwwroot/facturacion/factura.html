@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Factura - Facturación</title>
+
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+
+        <h1>Facturación</h1>
+        <h2>Pantalla Compleja - Factura</h2>
+
+        <div class="grupo-doble">
+            <div>
+                <label>Cliente</label>
+                <select id="cmbCliente"></select>
+            </div>
+
+            <div>
+                <label>Banco Destino</label>
+                <select id="cmbBanco"></select>
+            </div>
+        </div>
+
+        <label>Forma de Pago</label>
+        <select id="cmbFormaPago">
+            <option value="Transferencia">Transferencia</option>
+        </select>
+
+        <hr>
+
+        <h2>Detalle de Productos</h2>
+
+        <div class="grupo-doble">
+            <div>
+                <label>Producto</label>
+                <select id="cmbProducto" onchange="mostrarDatosProducto()"></select>
+            </div>
+
+            <div>
+                <label>Cantidad</label>
+                <input type="number" id="txtCantidad" min="1" value="1">
+            </div>
+        </div>
+
+        <div class="grupo-triple">
+            <div>
+                <label>Precio Unitario</label>
+                <input type="text" id="txtPrecio" readonly>
+            </div>
+
+            <div>
+                <label>Stock Disponible</label>
+                <input type="text" id="txtStock" readonly>
+            </div>
+
+            <div>
+                <label>Subtotal Línea</label>
+                <input type="text" id="txtSubtotalLinea" readonly>
+            </div>
+        </div>
+
+        <div class="botones">
+            <button onclick="agregarDetalle()">Agregar Producto</button>
+            <button onclick="guardarFactura()">Guardar Factura</button>
+            <button onclick="limpiarFactura()">Limpiar</button>
+            <button onclick="buscarFactura()">Buscar Factura</button>
+            <button onclick="anularFactura()">Anular Factura</button>
+        </div>
+
+        <h2>Detalle Agregado</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Precio Unitario</th>
+                    <th>Subtotal</th>
+                    <th>Quitar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaDetalle"></tbody>
+        </table>
+
+        <div class="totales">
+            <p><strong>Subtotal:</strong> $<span id="lblSubtotal">0.00</span></p>
+            <p><strong>IVA 15%:</strong> $<span id="lblIva">0.00</span></p>
+            <p><strong>Total:</strong> $<span id="lblTotal">0.00</span></p>
+        </div>
+
+        <h2>Facturas Registradas</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Número</th>
+                    <th>Cliente</th>
+                    <th>Fecha</th>
+                    <th>Total</th>
+                    <th>Estado</th>
+                    <th>Seleccionar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaFacturas"></tbody>
+        </table>
+
+        <button class="btn-salir" onclick="location.href='index.html'">
+            Volver a Facturación
+        </button>
+
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/factura.js"></script>
+</body>
+</html>

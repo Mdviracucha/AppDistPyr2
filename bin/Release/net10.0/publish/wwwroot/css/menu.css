@@ -1,0 +1,136 @@
+﻿body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1d3557, #457b9d);
+    min-height: 100vh;
+}
+
+.topbar {
+    height: 90px;
+    background: rgba(255,255,255,0.96);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 55px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+}
+
+.usuario-box h3 {
+    margin: 0;
+    color: #1d3557;
+}
+
+.usuario-box p {
+    margin: 3px 0;
+    color: #333;
+    font-size: 14px;
+}
+
+.servidor-box {
+    min-width: 320px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.25);
+}
+
+.panel-principal {
+    width: 1050px;
+    margin: 45px auto;
+    background: rgba(255,255,255,0.97);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 14px 38px rgba(0,0,0,0.32);
+    text-align: center;
+}
+
+    .panel-principal h1 {
+        margin: 0;
+        color: #1d3557;
+        font-size: 32px;
+    }
+
+.subtitulo {
+    margin-top: 8px;
+    margin-bottom: 35px;
+    color: #555;
+}
+
+.modulos {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+.card-modulo {
+    width: 285px;
+    height: 210px;
+    background: white;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    padding: 25px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+    transition: 0.2s;
+}
+
+    .card-modulo span,
+    .card-admin span {
+        font-size: 42px;
+    }
+
+    .card-modulo h2,
+    .card-admin h2 {
+        color: #1d3557;
+        margin: 12px 0 8px 0;
+    }
+
+    .card-modulo p,
+    .card-admin p {
+        color: #555;
+        font-size: 14px;
+    }
+
+    .card-modulo:hover,
+    .card-admin:hover {
+        transform: translateY(-6px);
+        background: #f1f7ff;
+    }
+
+.admin-area {
+    margin-top: 45px;
+}
+
+    .admin-area h3 {
+        color: #1d3557;
+        margin-bottom: 18px;
+    }
+
+.card-admin {
+    width: 390px;
+    min-height: 135px;
+    background: white;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    padding: 25px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+    transition: 0.2s;
+}
+
+.btn-salir {
+    margin-top: 40px;
+    padding: 13px 35px;
+    border: none;
+    border-radius: 10px;
+    background: #dc3545;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+    .btn-salir:hover {
+        background: #b02a37;
+    }

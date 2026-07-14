@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Reporte Saldos Bancarios</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+        <h1>Bancos</h1>
+        <h2>Reporte 2 - Saldos Bancarios</h2>
+
+        <div class="botones">
+            <button onclick="consultarReporte()">Consultar</button>
+            <button onclick="imprimirReporte()">Imprimir</button>
+            <button onclick="limpiarTabla()">Limpiar</button>
+            <button onclick="location.href='index.html'">Volver</button>
+        </div>
+
+        <h2>Resultado</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID Banco</th>
+                    <th>Banco</th>
+                    <th>Cuenta</th>
+                    <th>Tipo Cuenta</th>
+                    <th>Saldo</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="tablaReporte"></tbody>
+        </table>
+
+        <div class="totales">
+            <p><strong>Saldo total bancos:</strong> $<span id="lblTotal">0.00</span></p>
+        </div>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/reporteSaldosBanco.js"></script>
+</body>
+</html>

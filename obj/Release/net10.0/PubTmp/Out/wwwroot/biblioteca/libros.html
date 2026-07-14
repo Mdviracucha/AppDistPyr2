@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Libros</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+        <h1>Biblioteca</h1>
+        <h2>Pantalla Simple 2 - Libros</h2>
+
+        <input type="hidden" id="txtIdLibro">
+
+        <label>ISBN</label>
+        <input type="text" id="txtISBN">
+
+        <label>Título</label>
+        <input type="text" id="txtTitulo">
+
+        <label>Autor</label>
+        <select id="cmbAutor"></select>
+
+        <label>Valor Préstamo</label>
+        <input type="number" id="txtValorPrestamo" step="0.01">
+
+        <label>Stock</label>
+        <input type="number" id="txtStock">
+
+        <label>Estado</label>
+        <select id="cmbEstado">
+            <option value="Activo">Activo</option>
+            <option value="Inactivo">Inactivo</option>
+        </select>
+
+        <div class="botones">
+            <button onclick="guardarLibro()">Guardar</button>
+            <button onclick="modificarLibro()">Modificar</button>
+            <button onclick="eliminarLibro()">Eliminar</button>
+            <button onclick="buscarLibro()">Buscar</button>
+            <button onclick="limpiarLibro()">Limpiar</button>
+        </div>
+
+        <h2>Listado de Libros</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>ISBN</th>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Valor</th>
+                    <th>Stock</th>
+                    <th>Estado</th>
+                    <th>Seleccionar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaLibros"></tbody>
+        </table>
+
+        <button class="btn-salir" onclick="location.href='index.html'">Volver a Biblioteca</button>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/libros.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Gestión de Usuarios</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/usuarios.css">
+</head>
+<body>
+
+    <div class="panel-usuarios">
+        <h1>Gestión de Usuarios</h1>
+
+        <input type="hidden" id="txtIdUsuario">
+
+        <label>Nombre</label>
+        <input type="text" id="txtNombre">
+
+        <label>Correo</label>
+        <input type="email" id="txtCorreo">
+
+        <label>Contraseña</label>
+        <input type="password" id="txtPassword">
+
+        <label>Rol</label>
+        <select id="cmbRol">
+            <option value="Administrador">Administrador</option>
+            <option value="Usuario">Usuario</option>
+        </select>
+
+        <div class="botones">
+            <button onclick="guardarUsuario()">Guardar</button>
+            <button onclick="modificarUsuario()">Modificar</button>
+            <button onclick="eliminarUsuario()">Eliminar</button>
+            <button onclick="buscarUsuario()">Buscar</button>
+        </div>
+
+        <h2>Listado de Usuarios</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                    <th>Rol</th>
+                    <th>Seleccionar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaUsuarios"></tbody>
+        </table>
+
+        <button class="btn-salir" onclick="volverMenu()">Volver al Menú</button>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/usuarios.js"></script>
+</body>
+</html>

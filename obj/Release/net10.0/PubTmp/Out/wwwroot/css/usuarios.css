@@ -1,0 +1,78 @@
+﻿.panel-usuarios {
+    width: 950px;
+    margin: 35px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 14px 38px rgba(0,0,0,0.32);
+}
+
+    .panel-usuarios h1,
+    .panel-usuarios h2 {
+        text-align: center;
+        color: #1d3557;
+    }
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+    color: #1d3557;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+}
+
+    .botones button {
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        background: #1d3557;
+        color: white;
+        cursor: pointer;
+    }
+
+        .botones button:hover {
+            background: #0f2238;
+        }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #1d3557;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 9px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+    td button {
+        padding: 7px 12px;
+        border: none;
+        background: #457b9d;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+    }

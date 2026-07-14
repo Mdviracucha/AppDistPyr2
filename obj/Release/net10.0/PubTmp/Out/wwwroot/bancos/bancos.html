@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Bancos</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+        <h1>Bancos</h1>
+        <h2>Pantalla Simple 1 - Bancos</h2>
+
+        <input type="hidden" id="txtIdBanco">
+
+        <label>Nombre Banco</label>
+        <input type="text" id="txtNombreBanco">
+
+        <label>Número Cuenta</label>
+        <input type="text" id="txtNumeroCuenta">
+
+        <label>Tipo Cuenta</label>
+        <select id="cmbTipoCuenta">
+            <option value="">-- Seleccione tipo cuenta --</option>
+            <option value="Ahorros">Ahorros</option>
+            <option value="Corriente">Corriente</option>
+        </select>
+
+        <label>Saldo</label>
+        <input type="number" id="txtSaldo" step="0.01">
+
+        <label>Estado</label>
+        <select id="cmbEstado">
+            <option value="Activo">Activo</option>
+            <option value="Inactivo">Inactivo</option>
+        </select>
+
+        <div class="botones">
+            <button onclick="guardarBanco()">Guardar</button>
+            <button onclick="modificarBanco()">Modificar</button>
+            <button onclick="eliminarBanco()">Eliminar</button>
+            <button onclick="buscarBanco()">Buscar</button>
+            <button onclick="limpiarBanco()">Limpiar</button>
+        </div>
+
+        <h2>Listado de Bancos</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Banco</th>
+                    <th>Cuenta</th>
+                    <th>Tipo</th>
+                    <th>Saldo</th>
+                    <th>Estado</th>
+                    <th>Seleccionar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaBancos"></tbody>
+        </table>
+
+        <button class="btn-salir" onclick="location.href='index.html'">Volver a Bancos</button>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/bancos.js"></script>
+</body>
+</html>

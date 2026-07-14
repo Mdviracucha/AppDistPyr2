@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Módulo Biblioteca</title>
+    <link rel="stylesheet" href="../css/menu.css">
+</head>
+<body>
+
+    <main class="panel-principal">
+        <h1>MÓDULO BIBLIOTECA</h1>
+        <p class="subtitulo">Seleccione la pantalla que desea abrir</p>
+
+        <section class="modulos">
+            <button class="card-modulo" onclick="location.href='autores.html'">
+                <span>✍️</span>
+                <h2>Simple 1</h2>
+                <p>Autores</p>
+            </button>
+
+            <button class="card-modulo" onclick="location.href='libros.html'">
+                <span>📚</span>
+                <h2>Simple 2</h2>
+                <p>Libros</p>
+            </button>
+
+            <button class="card-modulo" onclick="location.href='prestamos.html'">
+                <span>📖</span>
+                <h2>Compleja</h2>
+                <p>Préstamos</p>
+            </button>
+        </section>
+
+        <section class="modulos" style="margin-top:30px;">
+            <button class="card-modulo" onclick="location.href='reporteEntrega.html'">
+                <span>📅</span>
+                <h2>Reporte 1</h2>
+                <p>Libros a Entregar</p>
+            </button>
+
+            <button class="card-modulo" onclick="location.href='reporteAutores.html'">
+                <span>📊</span>
+                <h2>Reporte 2</h2>
+                <p>Libros / Autores</p>
+            </button>
+        </section>
+
+        <button class="btn-salir" onclick="location.href='../menu.html'">Volver al Menú</button>
+    </main>
+
+    <script src="../js/header.js"></script>
+
+</body>
+</html>

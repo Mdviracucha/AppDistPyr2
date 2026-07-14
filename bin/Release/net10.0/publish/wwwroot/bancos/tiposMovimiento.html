@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Tipos Movimiento</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+        <h1>Bancos</h1>
+        <h2>Pantalla Simple 2 - Tipos de Movimiento</h2>
+
+        <input type="hidden" id="txtIdTipoMovimiento">
+
+        <label>Nombre</label>
+        <input type="text" id="txtNombre">
+
+        <label>Tipo</label>
+        <select id="cmbTipo">
+            <option value="">-- Seleccione tipo --</option>
+            <option value="Ingreso">Ingreso</option>
+            <option value="Egreso">Egreso</option>
+        </select>
+
+        <label>Descripción</label>
+        <input type="text" id="txtDescripcion">
+
+        <label>Estado</label>
+        <select id="cmbEstado">
+            <option value="Activo">Activo</option>
+            <option value="Inactivo">Inactivo</option>
+        </select>
+
+        <div class="botones">
+            <button onclick="guardarTipo()">Guardar</button>
+            <button onclick="modificarTipo()">Modificar</button>
+            <button onclick="eliminarTipo()">Eliminar</button>
+            <button onclick="buscarTipo()">Buscar</button>
+            <button onclick="limpiarTipo()">Limpiar</button>
+        </div>
+
+        <h2>Listado de Tipos de Movimiento</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Tipo</th>
+                    <th>Descripción</th>
+                    <th>Estado</th>
+                    <th>Seleccionar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaTipos"></tbody>
+        </table>
+
+        <button class="btn-salir" onclick="location.href='index.html'">Volver a Bancos</button>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/tiposMovimiento.js"></script>
+</body>
+</html>

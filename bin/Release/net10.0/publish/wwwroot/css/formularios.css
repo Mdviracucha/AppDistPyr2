@@ -1,0 +1,154 @@
+﻿.panel-formulario {
+    width: 1100px;
+    margin: 35px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 14px 38px rgba(0,0,0,0.32);
+}
+
+    .panel-formulario h1,
+    .panel-formulario h2 {
+        text-align: center;
+        color: #1d3557;
+    }
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+    color: #1d3557;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+}
+
+    .botones button {
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        background: #1d3557;
+        color: white;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+        .botones button:hover {
+            background: #0f2238;
+        }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 22px;
+}
+
+th {
+    background: #1d3557;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 9px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+    td button {
+        padding: 7px 12px;
+        border: none;
+        background: #457b9d;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+        td button:hover {
+            background: #1d3557;
+        }
+
+
+.grupo-doble {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.grupo-triple {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 18px;
+}
+
+hr {
+    margin: 25px 0;
+    border: 1px solid #ddd;
+}
+
+.totales {
+    width: 320px;
+    margin-left: auto;
+    margin-top: 25px;
+    background: #f1f7ff;
+    padding: 18px;
+    border-radius: 12px;
+    border-left: 6px solid #1d3557;
+}
+
+    .totales p {
+        font-size: 18px;
+        margin: 8px 0;
+    }
+
+.panel-cola {
+    margin: 25px 0;
+    padding: 20px;
+    background: #f1f7ff;
+    border-left: 6px solid #1d3557;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr auto auto;
+    gap: 15px;
+    align-items: center;
+}
+
+    .panel-cola button {
+        padding: 11px 18px;
+        border: none;
+        border-radius: 8px;
+        background: #1d3557;
+        color: white;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+        .panel-cola button:hover {
+            background: #0f2238;
+        }
+
+#lblPendientesCola {
+    display: inline-block;
+    min-width: 35px;
+    padding: 6px 10px;
+    margin-left: 6px;
+    background: #dc3545;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+}

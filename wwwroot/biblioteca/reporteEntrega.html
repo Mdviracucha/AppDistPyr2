@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Reporte Libros a Entregar</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+        <h1>Biblioteca</h1>
+        <h2>Reporte 1 - Libros a Entregar por Día</h2>
+
+        <label>Fecha de Entrega</label>
+        <input type="date" id="txtFecha">
+
+        <div class="botones">
+            <button onclick="consultarReporte()">Consultar</button>
+            <button onclick="imprimirReporte()">Imprimir</button>
+            <button onclick="limpiarTabla()">Limpiar</button>
+            <button onclick="location.href='index.html'">Volver</button>
+        </div>
+
+        <h2>Resultado</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Número Préstamo</th>
+                    <th>Libro</th>
+                    <th>Cantidad</th>
+                    <th>Fecha Entrega</th>
+                    <th>Valor Unitario</th>
+                    <th>Subtotal</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="tablaReporte"></tbody>
+        </table>
+
+        <div class="totales">
+            <p><strong>Total:</strong> $<span id="lblTotal">0.00</span></p>
+        </div>
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/reporteEntrega.js"></script>
+</body>
+</html>

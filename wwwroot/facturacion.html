@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Gestión de Clientes</title>
+
+    <link href="/css/estilos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="barra">
+        <div>GESTIÓN DE CLIENTES</div>
+        <div id="servidorTexto">Servidor</div>
+    </div>
+
+    <div class="contenedor">
+
+        <fieldset>
+            <legend>Datos Cliente</legend>
+
+            <div class="grid">
+
+                <label>ID Cliente</label>
+                <input disabled placeholder="(Automático)">
+
+                <label>Cédula</label>
+                <input placeholder="Ingrese cédula">
+
+                <label>Nombres</label>
+                <input placeholder="Ingrese nombres">
+
+                <label>Apellidos</label>
+                <input placeholder="Ingrese apellidos">
+
+                <label>Teléfono</label>
+                <input placeholder="Ingrese teléfono">
+
+                <label>Dirección</label>
+                <input placeholder="Ingrese dirección">
+
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Opciones</legend>
+
+            <div class="botones">
+                <button>Guardar</button>
+                <button>Eliminar</button>
+                <button>Actualizar</button>
+                <button>Listar</button>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Resultados</legend>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Cliente</th>
+                        <th>Cédula</th>
+                        <th>Nombres</th>
+                        <th>Apellidos</th>
+                        <th>Teléfono</th>
+                        <th>Dirección</th>
+                        <th>Servidor</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>1724700610</td>
+                        <td>Mateo David</td>
+                        <td>Viracucha Armijos</td>
+                        <td>0982953878</td>
+                        <td>Quito</td>
+                        <td id="servidorTabla">---</td>
+                    </tr>
+                </tbody>
+            </table>
+        </fieldset>
+
+    </div>
+    <script src="js/header.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

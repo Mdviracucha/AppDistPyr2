@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Clientes - Facturación</title>
+
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+
+    <div class="panel-formulario">
+
+        <h1>Facturación</h1>
+        <h2>Pantalla Simple 1 - Clientes</h2>
+
+        <input type="hidden" id="txtIdCliente">
+
+        <label>Cédula / RUC</label>
+        <input type="text" id="txtCedulaRuc" placeholder="Ingrese cédula o RUC">
+
+        <label>Nombres</label>
+        <input type="text" id="txtNombres" placeholder="Ingrese nombres">
+
+        <label>Apellidos</label>
+        <input type="text" id="txtApellidos" placeholder="Ingrese apellidos">
+
+        <label>Teléfono</label>
+        <input type="text" id="txtTelefono" placeholder="Ingrese teléfono">
+
+        <label>Dirección</label>
+        <input type="text" id="txtDireccion" placeholder="Ingrese dirección">
+
+        <div class="botones">
+            <button onclick="guardarCliente()">Guardar</button>
+            <button onclick="modificarCliente()">Modificar</button>
+            <button onclick="eliminarCliente()">Eliminar</button>
+            <button onclick="buscarCliente()">Buscar</button>
+            <button onclick="limpiarFormulario()">Limpiar</button>
+        </div>
+
+        <h2>Listado de Clientes</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Cédula/RUC</th>
+                    <th>Nombres</th>
+                    <th>Apellidos</th>
+                    <th>Teléfono</th>
+                    <th>Dirección</th>
+                    <th>Seleccionar</th>
+                </tr>
+            </thead>
+            <tbody id="tablaClientes"></tbody>
+        </table>
+
+        <button class="btn-salir" onclick="location.href='index.html'">
+            Volver a Facturación
+        </button>
+
+    </div>
+
+    <script src="../js/header.js"></script>
+    <script src="../js/clientes.js"></script>
+</body>
+</html>
